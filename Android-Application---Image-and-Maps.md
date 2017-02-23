@@ -22,5 +22,4 @@ The user can select Photo from Gallery or can take photo by using camera.
 
 Once the image is captured it will be displayed in Sign Up page as shown below.
 
-
-
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-5/master/Documentation/Screenshot_20170222-233137.png)
