@@ -26,5 +26,4 @@ Once the image is captured it will be displayed in Sign Up page as shown below.
 
 
 Map Location with Image: 
-
-![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-5/master/Documentation/map1.PNG)
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment-5/master/Documentation/Maps.jpeg)
